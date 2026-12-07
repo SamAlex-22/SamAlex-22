@@ -8,12 +8,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2800&pause=1100&color=F43F5E&center=true&vCenter=true&repeat=true&width=760&height=32&lines=%5B%2B%5D+Red+Team+Operations+%C2%B7+Adversary+Emulation+%C2%B7+Active+Directory+%26+AppSec;%5B%E2%98%85%5D+EC-Council+CPENT+%26+Cisco+Ethical+Hacker+%7C+TryHackMe+Top+2%25+Globally;%5B%2B%5D+Creator+of+OmniSINT+%E2%80%94+Cryptographic+OSINT+%26+Entity-Resolution+Engine;%5B%2B%5D+Breaking+complex+systems+to+engineer+stronger+defenses" alt="Red Team Telemetry Ticker" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2800&pause=1100&color=F43F5E&center=true&vCenter=true&repeat=true&width=760&height=32&lines=%5B%2B%5D+Red+Team+Operations+%C2%B7+Adversary+Emulation+%C2%B7+Active+Directory+%26+AppSec;%5B%E2%98%85%5D+CPENT+%C2%B7+CEH+%C2%B7+THM+Jr+Penetration+Tester+%7C+TryHackMe+Top+2%25;%5B%2B%5D+Creator+of+OmniSINT+%E2%80%94+Cryptographic+OSINT+%26+Entity-Resolution+Engine;%5B%2B%5D+Breaking+complex+systems+to+engineer+stronger+defenses" alt="Red Team Telemetry Ticker" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/OPERATION-RED%20TEAM-E11D48?style=for-the-badge&labelColor=0d1117" alt="Red Team" />
-  <img src="https://img.shields.io/badge/CLEARANCE-CPENT%20%C2%B7%20CEH-BE123C?style=for-the-badge&labelColor=0d1117" alt="CPENT and CEH" />
+  <img src="https://img.shields.io/badge/CLEARANCE-CPENT%20%C2%B7%20CEH%20%C2%B7%20JR%20PENTESTER-BE123C?style=for-the-badge&labelColor=0d1117" alt="CPENT, CEH and Jr Penetration Tester" />
   <a href="https://github.com/SamAlex-22/TryHackMe-WriteUps"><img src="https://img.shields.io/badge/TryHackMe-TOP%202%25-FF1744?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0d1117" alt="TryHackMe Top 2%" /></a>
 </p>
 
@@ -44,6 +44,7 @@ education: Sri Krishna College of Engineering and Technology — Final Year, B.E
 credentials:
   - EC-Council CPENT (Certified Penetration Testing Professional)
   - Cisco Certified Ethical Hacker (CEH)
+  - TryHackMe Jr Penetration Tester (Path Certificate)
   - TryHackMe — Top 2% Globally
 
 offensive_specializations:
@@ -327,6 +328,7 @@ C++ sensor-fusion firmware integrating accelerometer/tilt anomaly thresholds wit
 **🎖️ Security Certifications**
 - 🔴 **Certified Penetration Testing Professional (CPENT)** — *EC-Council*
 - 🔴 **Certified Ethical Hacker (CEH)** — *Cisco*
+- 🔴 **Jr Penetration Tester** — *TryHackMe*
 - ⚪ **Google Cloud Computing Foundations** — *Google*
 - ⚪ **AI For App Building** — *Google*
 - ⚪ **Version Control** — *Meta*
@@ -383,7 +385,7 @@ C++ sensor-fusion firmware integrating accelerometer/tilt anomaly thresholds wit
 ### `root@redteam:~# git log --graph --oneline ops.timeline`
 
 ```text
-* 2026 ─── Reached Top 2% Globally on TryHackMe & earned EC-Council CPENT
+* 2026 ─── Reached Top 2% Globally on TryHackMe · Earned CPENT & THM Jr Penetration Tester
 │         ├── Engineered OmniSINT (Cryptographic OSINT & Entity-Resolution Platform)
 │         ├── Building Gemini Red & OneSense | Final Year B.E. CSE (Cyber Security) @ SKCET
 │         └── Preparing for OSCP certification
