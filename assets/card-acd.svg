@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 452 218" width="100%" role="img" aria-label="active-chain-directory — Cryptographic Active Directory &amp; IAM">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11161e" />
+      <stop offset="100%" stop-color="#0b0e14" />
+    </linearGradient>
+    <radialGradient id="glow" cx="90%" cy="12%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect x="1" y="1" width="450" height="216" rx="11" fill="url(#bg)" stroke="#262c36" stroke-width="1.2" />
+  <rect x="2" y="2" width="448" height="214" rx="10" fill="url(#glow)" />
+  <rect x="1" y="1" width="450" height="3" rx="2" fill="#10b981" />
+
+  <!-- Category Badge -->
+  <rect x="22" y="20" width="204" height="22" rx="4" fill="#072118" stroke="#065f46" stroke-width="0.9" />
+  <circle cx="34" cy="31" r="3" fill="#10b981" />
+  <text x="44" y="35" class="mono" font-size="9.5" font-weight="700" fill="#6ee7b7" letter-spacing="0.8">IDENTITY &amp; ACCESS GOVERNANCE</text>
+
+  <!-- Key / Lock Vector Emblem -->
+  <g transform="translate(388, 18)">
+    <circle cx="20" cy="18" r="17" stroke="#0b3b2c" stroke-width="1.3" fill="#071913" />
+    <rect x="14" y="17" width="12" height="9" rx="2" fill="none" stroke="#34d399" stroke-width="1.4" />
+    <path d="M 16.5 17 V 14 A 3.5 3.5 0 0 1 23.5 14 V 17" fill="none" stroke="#34d399" stroke-width="1.4" />
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="22" y="72" class="sans" font-size="21" font-weight="800" fill="#f8fafc">active-chain-directory</text>
+  <text x="22" y="93" class="sans" font-size="12.5" font-weight="600" fill="#34d399">Cryptographic Active Directory &amp; Asset Access Control</text>
+
+  <!-- Concise Impact Lines -->
+  <text x="22" y="118" class="sans" font-size="12" fill="#94a3b8">Identity and access management architecture bridging enterprise Active</text>
+  <text x="22" y="136" class="sans" font-size="12" fill="#94a3b8">Directory domain models with cryptographic policy verification and</text>
+  <text x="22" y="154" class="sans" font-size="12" fill="#94a3b8">tamper-evident audit trails for privileged asset governance.</text>
+
+  <!-- Footer Divider -->
+  <line x1="22" y1="172" x2="430" y2="172" stroke="#1e242d" stroke-width="1" />
+
+  <!-- Tech Pills -->
+  <rect x="22" y="183" width="58" height="21" rx="4" fill="#161b22" stroke="#262c36" stroke-width="0.8" />
+  <text x="51" y="197" text-anchor="middle" class="mono" font-size="9.5" fill="#cbd5e1">Python</text>
+
+  <rect x="86" y="183" width="88" height="21" rx="4" fill="#161b22" stroke="#262c36" stroke-width="0.8" />
+  <text x="130" y="197" text-anchor="middle" class="mono" font-size="9.5" fill="#cbd5e1">Enterprise IAM</text>
+
+  <rect x="180" y="183" width="84" height="21" rx="4" fill="#161b22" stroke="#262c36" stroke-width="0.8" />
+  <text x="222" y="197" text-anchor="middle" class="mono" font-size="9.5" fill="#cbd5e1">AD Security</text>
+
+  <!-- CTA -->
+  <text x="428" y="197" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#34d399">INSPECT ↗</text>
+</svg>

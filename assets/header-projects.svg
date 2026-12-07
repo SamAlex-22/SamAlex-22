@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 34" width="100%" role="presentation">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+  <rect x="2" y="9" width="3.5" height="16" rx="1.5" fill="#e11d48" />
+  <text x="14" y="21" class="mono" font-size="11.5" font-weight="700" fill="#f8fafc" letter-spacing="1.6">SELECTED SECURITY ENGINEERING &amp; FIELD DOSSIERS</text>
+  <line x1="436" y1="17" x2="778" y2="17" stroke="#21262d" stroke-width="1" />
+  <text x="916" y="21" text-anchor="end" class="mono" font-size="10" fill="#64748b">CLICK ANY CARD TO INSPECT</text>
+</svg>

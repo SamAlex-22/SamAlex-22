@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 42" width="100%" role="img" aria-label="Read Security Articles on Medium">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+  <rect x="1" y="1" width="218" height="40" rx="8" fill="#11161f" stroke="#262c36" stroke-width="1.2" />
+  <rect x="14" y="11" width="20" height="20" rx="4" fill="#161d27" stroke="#30363d" stroke-width="0.8" />
+  <text x="24" y="25" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#cbd5e1">M</text>
+  <text x="46" y="25" class="mono" font-size="10.8" font-weight="700" fill="#f1f5f9" letter-spacing="0.8">ARTICLES</text>
+  <text x="202" y="25" text-anchor="end" class="mono" font-size="11" fill="#64748b">↗</text>
+</svg>

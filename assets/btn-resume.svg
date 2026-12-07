@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 42" width="100%" role="img" aria-label="View Resume and CV">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+  <rect x="1" y="1" width="218" height="40" rx="8" fill="#18080f" stroke="#9f1239" stroke-width="1.2" />
+  <rect x="14" y="11" width="20" height="20" rx="4" fill="#2e0a17" stroke="#be123c" stroke-width="0.8" />
+  <text x="24" y="25" text-anchor="middle" class="mono" font-size="9.5" font-weight="800" fill="#fda4af">CV</text>
+  <text x="46" y="25" class="mono" font-size="10.8" font-weight="700" fill="#fff1f2" letter-spacing="0.8">RESUME / CV</text>
+  <text x="202" y="25" text-anchor="end" class="mono" font-size="11" fill="#fb7185">↗</text>
+</svg>
