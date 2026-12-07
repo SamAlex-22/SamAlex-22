@@ -1,10 +1,5 @@
-# Generates the contribution snake animation and pushes SVGs to the `output` branch.
-# Referenced in README.md from:
-#   https://raw.githubusercontent.com/SamAlex-22/SamAlex-22/output/github-snake-dark.svg
-#   https://raw.githubusercontent.com/SamAlex-22/SamAlex-22/output/github-snake.svg
-#
-# SETUP: Repo Settings → Actions → General → Workflow permissions → "Read and write permissions"
-# First run: Go to Actions tab → "Generate Snake" → "Run workflow"
+# Generates the contribution snake animation in a custom Red Team Crimson palette
+# and pushes SVGs to the `output` branch.
 
 name: Generate Snake
 
@@ -24,13 +19,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate snake SVGs
+      - name: Generate Red Team Crimson snake SVGs
         uses: Platane/snk@v3
         with:
           github_user_name: SamAlex-22
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?palette=github-light&color_snake=#0f172a&color_dots=#ebedf0,#ffe4e6,#fda4af,#f43f5e,#be123c
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#f8fafc&color_dots=#161b22,#4c0519,#881337,#e11d48,#ff1744
 
       - name: Push to output branch
         uses: JamesIves/github-pages-deploy-action@v4

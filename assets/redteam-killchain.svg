@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 148" width="100%" role="img" aria-label="Red Team Engagement Lifecycle">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131820" />
+      <stop offset="100%" stop-color="#0b0e13" />
+    </linearGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff1744" />
+      <stop offset="100%" stop-color="#9f1239" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes flowGlow {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    .step1 { animation: flowGlow 3.6s ease-in-out 0.0s infinite; }
+    .step2 { animation: flowGlow 3.6s ease-in-out 0.6s infinite; }
+    .step3 { animation: flowGlow 3.6s ease-in-out 1.2s infinite; }
+    .step4 { animation: flowGlow 3.6s ease-in-out 1.8s infinite; }
+    .step5 { animation: flowGlow 3.6s ease-in-out 2.4s infinite; }
+    .step6 { animation: flowGlow 3.6s ease-in-out 3.0s infinite; }
+  </style>
+
+  <!-- Outer Container -->
+  <rect x="1" y="1" width="918" height="146" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1.2" />
+
+  <!-- Header Title -->
+  <circle cx="26" cy="22" r="3.5" fill="#e11d48" />
+  <text x="38" y="26" class="mono" font-size="10.5" font-weight="700" fill="#f43f5e" letter-spacing="1.6">ADVERSARY EMULATION KILL-CHAIN //</text>
+  <text x="292" y="26" class="mono" font-size="10.5" fill="#8b949e" letter-spacing="0.8">PTES &amp; MITRE ATT&amp;CK ALIGNED METHODOLOGY</text>
+  <text x="896" y="26" text-anchor="end" class="mono" font-size="10" fill="#64748b">[6-STAGE PIPELINE]</text>
+
+  <!-- Phase 1: x=20 -->
+  <g transform="translate(20, 42)">
+    <rect width="136" height="88" rx="7" fill="url(#cardBg)" stroke="#262c36" stroke-width="1" />
+    <rect x="1" y="1" width="134" height="3" rx="2" fill="url(#topBar)" class="step1" />
+    <text x="12" y="23" class="mono" font-size="10" font-weight="700" fill="#fb7185">01 // RECON</text>
+    <text x="12" y="44" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">OSINT &amp; Intel</text>
+    <text x="12" y="62" class="mono" font-size="9.5" fill="#94a3b8">OmniSINT · DNS</text>
+    <text x="12" y="76" class="mono" font-size="9.5" fill="#64748b">Attack Surface</text>
+  </g>
+  <text x="163" y="90" text-anchor="middle" class="mono step1" font-size="12" fill="#e11d48">›</text>
+
+  <!-- Phase 2: x=169 -->
+  <g transform="translate(169, 42)">
+    <rect width="136" height="88" rx="7" fill="url(#cardBg)" stroke="#262c36" stroke-width="1" />
+    <rect x="1" y="1" width="134" height="3" rx="2" fill="url(#topBar)" class="step2" />
+    <text x="12" y="23" class="mono" font-size="10" font-weight="700" fill="#fb7185">02 // ACCESS</text>
+    <text x="12" y="44" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">Web &amp; APIs</text>
+    <text x="12" y="62" class="mono" font-size="9.5" fill="#94a3b8">OWASP · Burp</text>
+    <text x="12" y="76" class="mono" font-size="9.5" fill="#64748b">Auth &amp; Injection</text>
+  </g>
+  <text x="312" y="90" text-anchor="middle" class="mono step2" font-size="12" fill="#e11d48">›</text>
+
+  <!-- Phase 3: x=318 -->
+  <g transform="translate(318, 42)">
+    <rect width="136" height="88" rx="7" fill="url(#cardBg)" stroke="#262c36" stroke-width="1" />
+    <rect x="1" y="1" width="134" height="3" rx="2" fill="url(#topBar)" class="step3" />
+    <text x="12" y="23" class="mono" font-size="10" font-weight="700" fill="#fb7185">03 // PRIVESC</text>
+    <text x="12" y="44" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">Host Escalation</text>
+    <text x="12" y="62" class="mono" font-size="9.5" fill="#94a3b8">Linux · Windows</text>
+    <text x="12" y="76" class="mono" font-size="9.5" fill="#64748b">Container Escape</text>
+  </g>
+  <text x="461" y="90" text-anchor="middle" class="mono step3" font-size="12" fill="#e11d48">›</text>
+
+  <!-- Phase 4: x=467 -->
+  <g transform="translate(467, 42)">
+    <rect width="136" height="88" rx="7" fill="url(#cardBg)" stroke="#262c36" stroke-width="1" />
+    <rect x="1" y="1" width="134" height="3" rx="2" fill="url(#topBar)" class="step4" />
+    <text x="12" y="23" class="mono" font-size="10" font-weight="700" fill="#fb7185">04 // LATERAL</text>
+    <text x="12" y="44" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">Active Directory</text>
+    <text x="12" y="62" class="mono" font-size="9.5" fill="#94a3b8">Kerberos · ACLs</text>
+    <text x="12" y="76" class="mono" font-size="9.5" fill="#64748b">Domain Dominance</text>
+  </g>
+  <text x="610" y="90" text-anchor="middle" class="mono step4" font-size="12" fill="#e11d48">›</text>
+
+  <!-- Phase 5: x=616 -->
+  <g transform="translate(616, 42)">
+    <rect width="136" height="88" rx="7" fill="url(#cardBg)" stroke="#262c36" stroke-width="1" />
+    <rect x="1" y="1" width="134" height="3" rx="2" fill="url(#topBar)" class="step5" />
+    <text x="12" y="23" class="mono" font-size="10" font-weight="700" fill="#fb7185">05 // CLOUD &amp; AI</text>
+    <text x="12" y="44" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">Modern Targets</text>
+    <text x="12" y="62" class="mono" font-size="9.5" fill="#94a3b8">AWS/Azure IAM</text>
+    <text x="12" y="76" class="mono" font-size="9.5" fill="#64748b">Red AI Agents</text>
+  </g>
+  <text x="759" y="90" text-anchor="middle" class="mono step5" font-size="12" fill="#e11d48">›</text>
+
+  <!-- Phase 6: x=764 -->
+  <g transform="translate(764, 42)">
+    <rect width="136" height="88" rx="7" fill="url(#cardBg)" stroke="#262c36" stroke-width="1" />
+    <rect x="1" y="1" width="134" height="3" rx="2" fill="url(#topBar)" class="step6" />
+    <text x="12" y="23" class="mono" font-size="10" font-weight="700" fill="#fb7185">06 // DEBRIEF</text>
+    <text x="12" y="44" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">Defense Impact</text>
+    <text x="12" y="62" class="mono" font-size="9.5" fill="#94a3b8">Evidence Chain</text>
+    <text x="12" y="76" class="mono" font-size="9.5" fill="#64748b">Remediation</text>
+  </g>
+</svg>

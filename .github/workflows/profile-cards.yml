@@ -1,6 +1,6 @@
-# Generates GitHub Profile Summary Cards in the Cyberpunk 2077 theme and commits them to main.
+# Generates GitHub Profile Summary Cards and builds the custom Red Team Crimson theme on main.
 # Cards are referenced in README.md from:
-#   https://raw.githubusercontent.com/SamAlex-22/SamAlex-22/main/profile-summary-card-output/2077/*.svg
+#   ./profile-summary-card-output/redteam/*.svg
 
 name: Profile Summary Cards
 
@@ -18,10 +18,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
+      - name: Generate base summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: SamAlex-22
           BRANCH_NAME: main
           UTC_OFFSET: 5.50
+
+      - name: Pull generated cards and build Red Team theme
+        run: |
+          git pull --rebase origin main
+          python3 scripts/build_redteam_cards.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output/redteam/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(metrics): refresh redteam profile summary cards"
+            git push origin main
+          fi
